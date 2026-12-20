@@ -1,6 +1,8 @@
 import os
 
-LINE = 'I remembered your birthday in the shower, forgot it by the towel, and sincerely wished the shampoo bottle happy birthday instead — honestly, it seemed touched.'
+# The joke escalates shower -> towel -> shampoo: the memory fades within
+# seconds, so the birthday wish lands on the nearest object instead.
+LINE = 'I remembered your birthday in the shower, forgot it by the towel, so I sincerely wished the shampoo bottle happy birthday instead — honestly, it looked genuinely touched.'
 
 
 def main():
