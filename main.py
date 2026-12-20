@@ -1,6 +1,6 @@
 import os
 
-LINE = "I set a reminder on my phone that just said DON'T FORGET and then I spent your whole birthday trying to work out what it was that I was not supposed to forget."
+LINE = 'I remembered in the shower, forgot by the towel, and ended up sincerely wishing the shampoo bottle a happy birthday instead — it seemed touched.'
 
 
 def main():
