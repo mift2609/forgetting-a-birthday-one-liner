@@ -1,6 +1,6 @@
 import os
 
-LINE = 'I remembered in the shower, forgot by the towel, and ended up sincerely wishing the shampoo bottle a happy birthday instead — it seemed touched.'
+LINE = 'I remembered your birthday in the shower, forgot it by the towel, and sincerely wished the shampoo bottle happy birthday instead — honestly, it seemed touched.'
 
 
 def main():
